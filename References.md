@@ -1,0 +1,1 @@
+A list of refs (articles, books, links). Anybody can (should!) contribute.
