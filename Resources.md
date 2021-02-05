@@ -1,4 +1,3 @@
-## Resources
 ### HMC
 
 ### General Physics
