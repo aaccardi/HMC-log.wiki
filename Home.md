@@ -7,7 +7,7 @@ Welcome to the HMC-log wiki!
 - [HyperPhysics](http://hyperphysics.phy-astr.gsu.edu/hbase/)  
   - A great resource I have always found useful in all areas of physics. Gives explanations of processes as well as including diagrams, equations, and calculators so you can check to see if you are doing it right. 
 
-### Python
+### Coding
 - [Python Tutorial and Dictionary](https://www.w3schools.com/python/)
   - Think of this like your pocket dictionary for the Python language. It also incudes a short tutorial to each type of their functions. Tutorials are very basic and stripped down. It is not great for learning to apply the functions, but is great for finding the function you need. It also includes your basic to NumPy, Matplotlib, and SciPy. This is a useful resource for finding things you need in Matplotlib. 
 - [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/index.html)
